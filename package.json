@@ -1,6 +1,6 @@
 {
   "name": "@maigic/blogtool",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Upload markdown local images to S3/R2 storage with auto watermark and link replacement",
   "type": "module",
   "main": "./dist/index.cjs",
