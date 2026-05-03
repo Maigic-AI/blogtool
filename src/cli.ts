@@ -8,8 +8,8 @@ import type { BlogtoolOptions, ProcessOptions } from "./types.js";
 async function loadConfig(configPath: string): Promise<BlogtoolOptions> {
   const absPath = join(process.cwd(), configPath);
   if (!existsSync(absPath)) {
-    console.error(`Config file not found: ${absPath}`);
-    process.exit(1);
+    console.log(`Config file not found: ${absPath}, skipping blogtool`);
+    process.exit(0);
   }
 
   const ext = extname(configPath).toLowerCase();
